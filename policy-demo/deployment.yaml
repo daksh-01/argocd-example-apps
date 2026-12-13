@@ -18,3 +18,7 @@ spec:
           image: nginx:1.27
           securityContext:
             privileged: true
+          resources:
+            limits:
+              cpu: "500m"
+              memory: "256Mi"     
